@@ -1,8 +1,8 @@
 ## I'm S-Bash
 
-A Software Engineer and Full-Stack Web Developer from Kano, Nigeria, interested in building practical software and exploring Artificial Intelligence.
+A Software Engineer and Full-Stack Web Developer interested in building practical software and exploring Artificial Intelligence.
 
-I enjoy learning new technologies and working on projects that solve real-world problems.
+I enjoy learning new technologies and working on cool projects.
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=S-bashh&layout=compact&theme=tokyonight&hide_border=true)
 ## My Tech Stack
@@ -25,14 +25,6 @@ A real estate agency management system designed to help manage properties, tenan
 
 Built with: PHP, MySQL, HTML, CSS, JavaScript and XAMPP.
 
-## Technologies & Tools
-
-- Languages: PHP, JavaScript, HTML, CSS
-- Web Development: HTML5, CSS3
-- Database: MySQL
-- Tools: Git & GitHub, XAMPP
-- Currently exploring: Artificial Intelligence and AI Engineering
-  
 
 ## Learning...
 
@@ -41,4 +33,5 @@ Built with: PHP, MySQL, HTML, CSS, JavaScript and XAMPP.
 🤝 Connect With Me
 
 - GitHub: "@S-bashh" (https://github.com/S-bashh)
+- Portfolio: (https://sbash.site.je)
 - Instagram: "@s_bash_" (https://www.instagram.com/s_bash_?dlrf=MWQydXZieXhkNGs1ag==)
