@@ -4,7 +4,6 @@ A Software Engineer and Full-Stack Web Developer interested in building practica
 
 I enjoy learning new technologies and working on cool projects.
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=S-bashh&layout=compact&theme=tokyonight&hide_border=true)
 ## My Current Tech Stack
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
