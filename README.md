@@ -28,10 +28,10 @@ Built with: PHP, MySQL, HTML, CSS, JavaScript and XAMPP.
 
 ## Learning...
 
-- Artificial Intelligence and Machine Learning.
+Artificial Intelligence and Machine Learning.
 
 🤝 Connect With Me
 
 - GitHub: "@S-bashh" (https://github.com/S-bashh)
-- Portfolio: (https://sbash.site.je)
+- Portfolio: (https://s-bash.site.je)
 - Instagram: "@s_bash_" (https://www.instagram.com/s_bash_?dlrf=MWQydXZieXhkNGs1ag==)
