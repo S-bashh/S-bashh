@@ -1,11 +1,11 @@
-## I'm S-Bash
+## I'm Basheer Muhammad Abbas (aka S-Bash)
 
 A Software Engineer and Full-Stack Web Developer interested in building practical software and exploring Artificial Intelligence.
 
 I enjoy learning new technologies and working on cool projects.
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=S-bashh&layout=compact&theme=tokyonight&hide_border=true)
-## My Tech Stack
+## My Current Tech Stack
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -16,14 +16,6 @@ I enjoy learning new technologies and working on cool projects.
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![XAMPP](https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white)
-
-## My Featured Project
-
-"Tambari Agency Management System" (https://github.com/S-bashh/tambari-agency-system)
-
-A real estate agency management system designed to help manage properties, tenants, tenancy agreements, rent payments, and agency operations.
-
-Built with: PHP, MySQL, HTML, CSS, JavaScript and XAMPP.
 
 
 ## Learning...
