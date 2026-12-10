@@ -1,8 +1,8 @@
-## I'm Basheer Muhammad Abbas (aka S-Bash)
+## I'm Basheer Muhammad Abbas, you can simply call me S-Bash!
 
 A Software Engineer and Full-Stack Web Developer interested in building practical software and exploring Artificial Intelligence.
 
-I enjoy learning new technologies and working on cool projects.
+Learning new technologies and working on cool projects.
 
 ## My Current Tech Stack
 
